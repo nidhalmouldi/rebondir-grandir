@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" role="img" aria-label="Rebondir Grandir">
+  <g fill="none" stroke="#2F6170" stroke-width="3.2" stroke-linecap="round">
+    <path d="M86 58 C 92 44, 104 32, 122 26"/>
+    <path d="M90 58 C 94 48, 100 42, 108 38"/>
+    <path d="M82 58 C 80 50, 74 44, 66 42"/>
+    <path d="M94 58 C 100 52, 110 50, 118 50"/>
+  </g>
+  <circle cx="138" cy="20" r="11" fill="#E0457B"/>
+  <text x="100" y="86" text-anchor="middle" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-weight="700" font-size="27" fill="#2F6170" letter-spacing="0.5">REBONDIR</text>
+  <text x="100" y="113" text-anchor="middle" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-weight="700" font-size="27" fill="#E0457B" letter-spacing="0.5">GRANDIR</text>
+</svg>
