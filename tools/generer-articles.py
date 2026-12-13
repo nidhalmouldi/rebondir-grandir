@@ -51,7 +51,7 @@ def head(title, desc, url, prefix, og_type="website", extra_ld=None):
   <meta property="og:url" content="{url}">
   <meta property="og:image" content="{SITE_URL}/images/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="{prefix}images/logo.svg" type="image/svg+xml">
+  <link rel="icon" href="{prefix}images/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="{FONTS}" rel="stylesheet">
@@ -66,7 +66,7 @@ def header(prefix):
     return f"""<header class="header">
   <div class="container header__inner">
     <a href="{prefix or './'}" class="header__logo" aria-label="Rebondir Grandir, accueil">
-      <img src="{prefix}images/logo.svg" alt="Rebondir Grandir" width="92" height="55">
+      <img src="{prefix}images/logo.png" alt="Rebondir Grandir" width="64" height="64">
     </a>
     <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
       <span></span><span></span><span></span>
@@ -76,8 +76,8 @@ def header(prefix):
       <a href="{home}#accompagnements">Accompagnements</a>
       <a href="{prefix}inspirations/">Inspirations</a>
       <a href="{home}#faq">FAQ</a>
-      <a href="{home}#rdv" class="btn btn--pink btn--sm">Réserver un appel</a>
     </nav>
+    <a href="{home}#rdv" class="btn btn--pink btn--sm header__cta">Prendre RDV</a>
   </div>
 </header>
 """
@@ -86,7 +86,7 @@ def header(prefix):
 def footer(prefix):
     return f"""<footer class="footer">
   <div class="container footer__inner">
-    <img src="{prefix}images/logo.svg" alt="Rebondir Grandir" width="110" height="66" class="footer__logo" loading="lazy">
+    <img src="{prefix}images/logo.png" alt="Rebondir Grandir" width="130" height="130" class="footer__logo" loading="lazy">
     <p class="script footer__script">Un accompagnement bienveillant, concret et 100 % personnalisé ♥</p>
     <nav class="footer__nav">
       <a href="{prefix}index.html#apropos">À propos</a><a href="{prefix}index.html#accompagnements">Accompagnements</a><a href="{prefix}inspirations/">Inspirations</a><a href="{prefix}index.html#faq">FAQ</a><a href="{prefix}index.html#rdv">Contact</a>
@@ -124,7 +124,7 @@ def article_page(a):
         "articleSection": a["cat"],
         "author": {"@type": "Person", "name": "Clotilde Grandjean", "url": f"{SITE_URL}/#apropos"},
         "publisher": {"@type": "Organization", "name": "Rebondir • Grandir",
-                      "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/images/logo.svg"}},
+                      "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/images/logo.png"}},
     }
     ld_crumbs = {
         "@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -160,7 +160,7 @@ def article_page(a):
       <p class="question">{e(a['question'])}</p>
       <aside class="article__cta">
         <p class="script">Envie d'en parler ?</p>
-        <p>Je vous propose un <strong>appel découverte offert de 10 minutes</strong> pour faire le point, à Orléans, à Paris ou en visio.</p>
+        <p>Je vous propose un <strong>appel découverte offert de 15 minutes</strong> pour faire le point, à Orléans, à Paris ou en visio.</p>
         <a href="{prefix}index.html#rdv" class="btn btn--pink">Réserver mon appel découverte</a>
       </aside>
     </div>
